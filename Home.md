@@ -1,4 +1,6 @@
-# 当前开发计划（2026/2/22 - 2026/3/20实现DEMO）
+# WorldWarface DEMO Development 第1期
+
+## _当前开发计划（2026/2/22 - 2026/3/20实现DEMO）_
 ## 1. DEMO核心循环
 <img width="1784" height="870" alt="New Flowchart" src="https://github.com/user-attachments/assets/24acf014-024d-4cbc-a614-2dc95cf3abda" />
 
